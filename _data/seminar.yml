@@ -2,6 +2,11 @@
 # Fields: date, time, presenter, paper, link (optional)
 
 - date: "2026-12-04"
+  time: "3–5 PM EST meeting; Paper presentation (90 min)"
+  presenter: "Jiaxi Li"
+  paper: "Literature Review on RSI"
+
+- date: "2026-12-04"
   time: "3–5 PM EST meeting; Writing and conferences mini-session (30 min)"
   presenter: "Yu Wang"
   paper: "How to Write Papers and Attend Conferences"
