@@ -52,6 +52,14 @@ In Graph Neural Networks: Foundations, Frontiers, and Applications, Lingfei Wu, 
 ---
 ## Conference and Journal Papers
 
+[Do Defenses Against LLM Extraction Work Across Attacks? A Lifecycle Benchmark of Black-Box Model Extraction](https://openreview.net/forum?id=onikA0KWkD)\
+Shuze Liu, Kaixiang Zhao, Runyang Xu, Jingzhi Chen, Nathan Wu, Yu Wang, Yushun Dong.\
+International Conference on Learning Representations (ICLR), 2027 (accepted). [[arXiv]](https://arxiv.org/abs/2610.00839) [[Code]](https://github.com/sliu11-byte/MEA-Bench)
+
+[Co-adaptive Rule Routing and Constraining for Structured Knowledge Retrieval](https://openreview.net/forum?id=63b2JLGQOn)\
+Zhisheng Qi, Haoyu Han, Jiaxi Li, Bing He, Huiyuan Chen, Franck Dernoncourt, Ryan A. Rossi, Mahantesh M. Halappanavar, Jin Lu, Yu Zhang, Tianming Liu, Yu Wang.\
+International Conference on Learning Representations (ICLR), 2027 (accepted). [[arXiv]](https://arxiv.org/abs/2610.14465)
+
 [Benchmarking Multi-Modal Graph-Based Social Media Popularity Prediction](https://arxiv.org/abs/2606.27539)\
 Utkarsh Sahu, Zhisheng Qi, Li Zhu, Yizhao Yang, Jun Li, Ryan Rossi, Yu Wang.\
 Conference on Neural Information Processing Systems (NeurIPS), Evaluations & Datasets Track, 2026.
